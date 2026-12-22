@@ -13,8 +13,8 @@
     "border": "#525053",
     "transparent": "#00000000",
     "text-default": "#f7f1ff",
-    "text-muted": "#8b888f",
-    "text-secondary": "#8b888f",
+    "text-muted": "#9a979e",
+    "text-secondary": "#9a979e",
     "text-disabled": "#69676c",
     "text-over-accent": "#222222",
     "text-over-accent-inverted": "#f7f1ff",
@@ -656,8 +656,31 @@
     "ParameterInfo.currentParameterForeground": "accent",
     "SearchEverywhere.SearchField.borderColor": "layer-0-border-inline",
     "Plugins.borderColor": "layer-0-border",
-    "GotItTooltip.iconBorderColor": "foreground",
-    "Tooltip.Learning.iconBorderColor": "foreground",
+    "ToolTip": {
+      "infoForeground": "#bab6c0",
+      "shortcutForeground": "#bab6c0"
+    },
+    "SearchField.errorForeground": "#fb81a6",
+    "Abbreviation.foreground": "#bab6c0",
+    "GotItTooltip": {
+      "iconBorderColor": "foreground",
+      "linkForeground": "blue-130",
+      "linkUnderlineDefaultColor": "blue-130",
+      "linkUnderlineHoveredColor": "blue-130",
+      "secondaryActionForeground": "blue-130"
+    },
+    "Tooltip.Learning": {
+      "iconBorderColor": "foreground",
+      "linkForeground": "blue-130",
+      "linkUnderlineDefaultColor": "blue-130",
+      "linkUnderlineHoveredColor": "blue-130",
+      "secondaryActionForeground": "blue-130"
+    },
+    "Bookmark": {
+      "iconBackground": "accent",
+      "Mnemonic.iconBackground": "accent-muted",
+      "Mnemonic.iconBorderColor": "accent"
+    },
     "DataSummary.Chart.barColor": "accent",
     "Lesson": {
       "shortcutBackground": "border",

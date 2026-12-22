@@ -195,6 +195,11 @@ class ThemeCheck {
     put("org.toml.BOOLEAN", "JSON.KEYWORD");
     put("CUSTOM_NUMBER_ATTRIBUTES", "DEFAULT_NUMBER");
   }};
+  static final Set<String> PUNCTUATION = Set.of("DEFAULT_BRACES", "DEFAULT_BRACKETS", "DEFAULT_COMMA", "DEFAULT_DOC_MARKUP",
+    "DEFAULT_DOT", "DEFAULT_HIGHLIGHTED_REFERENCE", "DEFAULT_PARENTHS", "DEFAULT_SEMICOLON");
+  // One key per palette role. Light must give every key with a role's dark color that role's light color.
+  static final List<String> SYNTAX_ROLES = List.of("DEFAULT_KEYWORD", "DEFAULT_CONSTANT", "DEFAULT_STRING",
+    "DEFAULT_FUNCTION_DECLARATION", "DEFAULT_METADATA", "DEFAULT_NUMBER", "NOT_USED_ELEMENT_ATTRIBUTES", "DEFAULT_LINE_COMMENT");
 
   static final java.util.regex.Pattern HEX_COLOR = java.util.regex.Pattern.compile("#?[0-9a-fA-F]{6}([0-9a-fA-F]{2})?");
   static final java.util.regex.Pattern DARCULA_ADDITION = java.util.regex.Pattern.compile("<additionalTextAttributes\\b[^>]*>");
@@ -511,7 +516,8 @@ class ThemeCheck {
         var before = original.get(key);
         var after = attrs.get(key);
         if (!(isLight && isContrast)) {
-          check(before.equals(after), "Preserved syntax: " + theme.getName() + " / " + key);
+          // Contrast also brightens punctuation, so it is not dimmer than comments.
+          check((isContrast && PUNCTUATION.contains(key)) || before.equals(after), "Preserved syntax: " + theme.getName() + " / " + key);
           continue;
         }
         check(after != null && before.getFontType() == after.getFontType() && before.getEffectType() == after.getEffectType()
@@ -591,6 +597,37 @@ class ThemeCheck {
                                             {"ProgressBar.progressCounterForeground","ProgressBar.progressCounterBackground"},
                                             {"Plugins.tagForeground","Plugins.paidTagBackground"}})
           check(contrast(color(defaults,pair[0]),color(defaults,pair[1]))>=4.5,"Text on popups and tags: "+theme.getName()+" / "+pair[0]);
+        // Secondary text also sits on the window frame, popups, and tooltips, not only on panels.
+        for (String[] pair : new String[][]{{"StatusBar.Widget.foreground","StatusBar.background"},
+                                            {"StatusBar.Breadcrumbs.foreground","StatusBar.background"},
+                                            {"ToolWindow.Button.foreground","MainWindow.background"},
+                                            {"MainWindow.Tab.foreground","MainWindow.Tab.background"},
+                                            {"MenuItem.acceleratorForeground","MenuItem.background"},
+                                            {"Popup.Advertiser.foreground","Popup.Advertiser.background"},
+                                            {"CompletionPopup.Advertiser.foreground","CompletionPopup.Advertiser.background"},
+                                            {"ParameterInfo.infoForeground","ParameterInfo.background"},
+                                            {"ToolTip.infoForeground","ToolTip.background"},
+                                            {"ToolTip.shortcutForeground","ToolTip.background"},
+                                            {"SearchField.errorForeground","SearchField.errorBackground"},
+                                            {"GotItTooltip.linkForeground","GotItTooltip.background"},
+                                            {"Tooltip.Learning.linkForeground","Tooltip.Learning.background"},
+                                            {"Bookmark.MnemonicAssigned.foreground","Bookmark.MnemonicAssigned.background"}})
+          check(contrast(color(defaults,pair[0]),color(defaults,pair[1]))>=4.5,"Secondary text: "+theme.getName()+" / "+pair[0]);
+        check(contrast(palette.get("popup-completion-match-text"),colors.get("LOOKUP_COLOR"))>=4.5,"Completion match: "+theme.getName());
+        check(color(defaults,"Bookmark.iconBackground").equals(palette.get("accent")),"Bookmarks follow the accent: "+theme.getName());
+        check(color(defaults,"Label.foreground").equals(palette.get("foreground")),"Labels use the palette's text color: "+theme.getName());
+        if (isLight) {
+          // IntelliJ Light's fixed grays and whites are too faint, or stand out, on warm paper.
+          for (String[] pair : new String[][]{{"Plugins.SectionHeader.foreground","Plugins.SectionHeader.background"},
+                                              {"Editor.foreground","Editor.background"},
+                                              {"GotItTooltip.stepForeground","GotItTooltip.background"},
+                                              {"Tooltip.Learning.codeForeground","Tooltip.Learning.background"},
+                                              {"Bookmark.MnemonicCurrent.foreground","Bookmark.MnemonicCurrent.background"},
+                                              {"ToggleButton.offForeground","ToggleButton.offBackground"}})
+            check(contrast(color(defaults,pair[0]),color(defaults,pair[1]))>=4.5,"Light text: "+pair[0]);
+          for (String key : List.of("Plugins.background","Tree.textBackground"))
+            check(color(defaults,key).equals(color(defaults,"Panel.background")),"Paper background: "+key);
+        }
         // The preselected completion item, before arrow keys focus the list. Stock Islands Dark reaches about 1.2:1.
         check(contrast(color(defaults,"CompletionPopup.selectionInactiveBackground"),colors.get("LOOKUP_COLOR"))>=1.2,"Completion selection visible: "+theme.getName());
         // Indeterminate progress animates between two colors; identical ones look like a frozen full bar.
@@ -623,6 +660,9 @@ class ThemeCheck {
         double comments=contrast(attrs.get("DEFAULT_LINE_COMMENT").getForegroundColor(),background);
         double gutter=contrast(colors.get("LINE_NUMBERS_COLOR"),background);
         check(comments>=5.5&&gutter>=5.5,"Contrast comments/gutter: "+theme.getName());
+        for (String key : PUNCTUATION)
+          if (attrs.get(key).getForegroundColor() != null)
+            check(contrast(attrs.get(key).getForegroundColor(),background)>=comments,"Punctuation must not be dimmer than comments: "+theme.getName()+" / "+key);
         check(contrast(color(defaults,"Label.infoForeground"),color(defaults,"Panel.background"))>=4.5,"Secondary text");
         if(defaults.getInt("Islands")==1) {
           check(contrast(color(defaults,"StatusBar.Widget.foreground"),color(defaults,"StatusBar.background"))>=4.5,"Status labels");
@@ -665,6 +705,24 @@ class ThemeCheck {
           check(contrast(value.getForegroundColor(), editor) >= textContrast,
                 "Editor text contrast below " + textContrast + ":1: " + path + " / " + entry.getKey());
         }
+        // Folded code and inlay hints are read on their own chips.
+        for (String key : List.of("FOLDED_TEXT_ATTRIBUTES", "INLAY_DEFAULT", "PROPERTIES.INVALID_STRING_ESCAPE"))
+          check(contrast(schemeAttrs.get(key).getForegroundColor(), schemeAttrs.get(key).getBackgroundColor()) >= 4.5,
+                "Text on chips below 4.5:1: " + path + " / " + key);
+        check(contrast(colors(root).get("LINE_NUMBERS_COLOR"), editor) >= 3.5, "Line numbers below 3.5:1: " + path);
+        // Light Contrast is generated from Light, so checking Light covers both.
+        if (path.getFileName().toString().matches("emberkai-light(-no-italics)?\\.xml")) {
+          var darkAttrs = attributes(xml(path.resolveSibling(path.getFileName().toString().replace("-light", ""))));
+          for (String role : SYNTAX_ROLES)
+            for (var entry : darkAttrs.entrySet()) {
+              var value = schemeAttrs.get(entry.getKey());
+              if (value == null || value.getForegroundColor() == null || value.getBackgroundColor() != null
+                  || entry.getKey().startsWith("RAINBOW_COLOR")
+                  || !darkAttrs.get(role).getForegroundColor().equals(entry.getValue().getForegroundColor())) continue;
+              check(value.getForegroundColor().equals(schemeAttrs.get(role).getForegroundColor()),
+                    "Light must keep the dark scheme's color role: " + path + " / " + entry.getKey() + " like " + role);
+            }
+        }
         // Ignored files are dimmed in the Project view and Changes lists, but must stay readable.
         var schemeColors = colors(root);
         for (String key : List.of("FILESTATUS_IDEA_FILESTATUS_IGNORED", "FILESTATUS_IGNORE.PROJECT_VIEW.IGNORED"))
@@ -681,6 +739,10 @@ class ThemeCheck {
                 "Highlight needs a visible background and scrollbar mark: " + path + " / " + key);
         check(distance(schemeAttrs.get("SEARCH_RESULT_ATTRIBUTES").getBackgroundColor(),
                        schemeAttrs.get("WRITE_SEARCH_RESULT_ATTRIBUTES").getBackgroundColor()) >= 30, "Write usages must differ from read usages: " + path);
+        // The identifier under the caret changes constantly; mark it with a soft fill, not a bright box.
+        for (String key : List.of("IDENTIFIER_UNDER_CARET_ATTRIBUTES", "WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES"))
+          check(schemeAttrs.get(key).getBackgroundColor() != null && contrast(schemeAttrs.get(key).getBackgroundColor(), editor) >= 1.1,
+                "Identifier under the caret needs a fill: " + path + " / " + key);
         check(schemeAttrs.get("RUNTIME_ERROR").getEffectColor() != null, "Runtime errors need a visible underline: " + path);
         // With Accessibility > "Adjust colors for red-green vision deficiency" on, added, modified, and
         // deleted changes must stay apart as seen with that deficiency, and diff text must stay readable.

@@ -99,7 +99,7 @@
     <option name="JUPYTER.GUTTER_INPUT_EXECUTION_COUNT" value="#00758f" />
     <option name="JUPYTER.GUTTER_OUTPUT_EXECUTION_COUNT" value="#bf400d" />
     <option name="JUPYTER.PROGRESS_STATUS_RUNNING_COLOR" value="#00935e" />
-    <option name="LINE_NUMBERS_COLOR" value="#625d60" />
+    <option name="LINE_NUMBERS_COLOR" value="#625d5f" />
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="#524d50" />
     <option name="LOOKUP_COLOR" value="#fefaf8" />
     <option name="METHOD_SEPARATORS_COLOR" value="#d3cdcc" />
@@ -170,13 +170,13 @@
     <option name="VCS_ANNOTATIONS_COLOR_5" value="#bf400d" />
     <option name="VISUAL_INDENT_GUIDE" value="#ede7e5" />
     <option name="WHITESPACES" value="#bfb9ba" />
-    <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="#9a9598" />
+    <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="#857f82" />
   </colors>
   <attributes>
     <option name="$EXCLUDED_NODE">
       <value>
         <option name="EFFECT_TYPE" value="3" />
-        <option name="EFFECT_COLOR" value="#9a9598" />
+        <option name="EFFECT_COLOR" value="#857f82" />
       </value>
     </option>
     <option name="$HAS_READ_ONLY_CHILD">
@@ -191,7 +191,7 @@
     </option>
     <option name="$NUMBER_OF_USAGES">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="$READ_ONLY_PREFIX">
@@ -206,7 +206,7 @@
     </option>
     <option name="AI_INLAY_BUTTON_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
         <option name="EFFECT_COLOR" value="#7459c8" />
       </value>
     </option>
@@ -320,7 +320,7 @@
     <option name="BEAN.INACTIVE">
       <value>
         <option name="EFFECT_TYPE" value="6" />
-        <option name="EFFECT_COLOR" value="#9a9598" />
+        <option name="EFFECT_COLOR" value="#857f82" />
       </value>
     </option>
     <option name="BLINKING_HIGHLIGHTS_ATTRIBUTES">
@@ -521,7 +521,7 @@
     </option>
     <option name="CODE_VISION_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="CODE_VISION_HOVERED">
@@ -688,7 +688,7 @@
     </option>
     <option name="CSS.COLON">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
         <option name="EFFECT_TYPE" value="5" />
       </value>
     </option>
@@ -780,7 +780,7 @@
     <option name="CUSTOM_VALID_STRING_ESCAPE_ATTRIBUTES" baseAttributes="DEFAULT_VALID_STRING_ESCAPE"/>
     <option name="Closure braces">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="CodeWithMe.USER_1_MARKER">
@@ -898,12 +898,12 @@
     </option>
     <option name="DEFAULT_BRACES">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="DEFAULT_BRACKETS">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="DEFAULT_CLASS_NAME">
@@ -918,7 +918,7 @@
     </option>
     <option name="DEFAULT_COMMA">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="DEFAULT_CONSTANT">
@@ -943,18 +943,18 @@
     </option>
     <option name="DEFAULT_DOC_COMMENT_TAG_VALUE">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
         <option name="FONT_TYPE" value="3" />
       </value>
     </option>
     <option name="DEFAULT_DOC_MARKUP">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="DEFAULT_DOT">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="DEFAULT_ENTITY">
@@ -1061,7 +1061,7 @@
     </option>
     <option name="DEFAULT_PARENTHS">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="DEFAULT_PREDEFINED_SYMBOL">
@@ -1091,7 +1091,7 @@
     </option>
     <option name="DEFAULT_SEMICOLON">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="DEFAULT_STATIC_FIELD">
@@ -1190,7 +1190,7 @@
     </option>
     <option name="DOC_TIPS_SHORTCUT">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
         <option name="EFFECT_COLOR" value="#d3cdcc" />
         <option name="EFFECT_TYPE" value="0" />
       </value>
@@ -1271,7 +1271,7 @@
     </option>
     <option name="FOLDED_TEXT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="#706b6e" />
+        <option name="FOREGROUND" value="#625d60" />
         <option name="BACKGROUND" value="#ede7e5" />
       </value>
     </option>
@@ -1444,7 +1444,7 @@
     </option>
     <option name="HAML_TAG">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="HAML_TAG_NAME">
@@ -1496,7 +1496,7 @@
     </option>
     <option name="HTML_TAG">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="HTML_TAG_NAME">
@@ -1600,7 +1600,7 @@
     <option name="INACTIVE_HYPERLINK_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="#6f6a6d" />
-        <option name="EFFECT_COLOR" value="#9a9598" />
+        <option name="EFFECT_COLOR" value="#6f6a6d" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
@@ -1666,7 +1666,7 @@
     </option>
     <option name="INLAY_BUTTON_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
         <option name="EFFECT_COLOR" value="#d3cdcc33" />
       </value>
     </option>
@@ -1678,7 +1678,7 @@
     </option>
     <option name="INLAY_BUTTON_HINT">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="INLAY_BUTTON_HOVERED">
@@ -1689,13 +1689,13 @@
     </option>
     <option name="INLAY_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="#706b6e" />
+        <option name="FOREGROUND" value="#625d60" />
         <option name="BACKGROUND" value="#ede7e5" />
       </value>
     </option>
     <option name="INLAY_TEXT_WITHOUT_BACKGROUND">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="INLINE_PARAMETER_HINT">
@@ -2086,7 +2086,7 @@
     </option>
     <option name="LIVE_TEMPLATE_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="#c27800" />
+        <option name="FOREGROUND" value="#814e00" />
         <option name="BACKGROUND" value="#f9dde2" />
       </value>
     </option>
@@ -2138,7 +2138,7 @@
     </option>
     <option name="LUA_REGION_DESC">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="LUA_SELF">
@@ -2172,7 +2172,7 @@
     </option>
     <option name="MARKDOWN.BULLET_LIST">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="MARKDOWN.EXPLICIT_LINK">
@@ -2445,7 +2445,7 @@
     </option>
     <option name="MERMAID_FRONTMATTER_DELIMITER">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="MERMAID_GENERIC">
@@ -2481,7 +2481,7 @@
     </option>
     <option name="MY_BORDERED">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="NG.BANANA_BINDING_ATTR_NAME">
@@ -2529,7 +2529,7 @@
     </option>
     <option name="NO_ANALYSIS">
       <value>
-        <option name="ERROR_STRIPE_COLOR" value="#9a9598" />
+        <option name="ERROR_STRIPE_COLOR" value="#857f82" />
       </value>
     </option>
     <option name="OC.CLASS_REFERENCE">
@@ -2765,7 +2765,7 @@
     </option>
     <option name="PROPERTIES.INVALID_STRING_ESCAPE">
       <value>
-        <option name="FOREGROUND" value="#e1346e" />
+        <option name="FOREGROUND" value="#b3004f" />
         <option name="BACKGROUND" value="#f9dde2" />
         <option name="EFFECT_COLOR" value="#e1346e" />
         <option name="EFFECT_TYPE" value="2" />
@@ -2781,7 +2781,7 @@
     </option>
     <option name="PROPERTIES.KEY_VALUE_SEPARATOR">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="PROTOCOL_REFERENCE">
@@ -2939,7 +2939,7 @@
     </option>
     <option name="REGEXP.REDUNDANT_ESCAPE">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
@@ -3114,7 +3114,7 @@
     </option>
     <option name="RUBY_LINE_CONTINUATION">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="RUBY_LOCAL_VAR_ID">
@@ -3623,7 +3623,7 @@
     </option>
     <option name="STRUCTURE_VIEW_CODE_CELL_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -3690,7 +3690,7 @@
     </option>
     <option name="TAB_SELECTED_INACTIVE">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="TEMPLATE_VARIABLE_ATTRIBUTES">
@@ -3896,12 +3896,12 @@
     </option>
     <option name="XML_PROLOGUE">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="XML_TAG">
       <value>
-        <option name="FOREGROUND" value="#6f6a6d" />
+        <option name="FOREGROUND" value="#615d60" />
       </value>
     </option>
     <option name="XML_TAG_NAME">
@@ -4011,19 +4011,19 @@
     </option>
       <option name="org.rust.LIFETIME">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#00758f" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
       <option name="org.rust.TYPE_PARAMETER">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#00758f" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
       <option name="org.rust.MACRO">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#007b4e" />
       </value>
     </option>
       <option name="org.rust.FUNCTION_CALL" baseAttributes="DEFAULT_FUNCTION_CALL"/>
@@ -4032,12 +4032,12 @@
       <option name="org.rust.MUT_PARAMETER" baseAttributes="DEFAULT_REASSIGNED_PARAMETER"/>
       <option name="org.rust.DIMMED_TEXT">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#71639c" />
       </value>
     </option>
       <option name="org.rust.CFG_DISABLED_CODE">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#71639c" />
       </value>
     </option>
       <option name="org.rust.UNSAFE_CODE">
@@ -4047,24 +4047,24 @@
     </option>
       <option name="org.rust.GENERATED_ITEM">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#7357c7" />
       </value>
     </option>
       <option name="osmorc.headerName">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#ce1e59" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
       <option name="osmorc.directiveName">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#00758f" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
       <option name="osmorc.attributeName">
       <value>
-        <option name="FOREGROUND" value="#00794c" />
+        <option name="FOREGROUND" value="#bf400d" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>

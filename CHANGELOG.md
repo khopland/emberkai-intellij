@@ -2,6 +2,27 @@
 
 ## [Unreleased]
 
+## [2.2.1]
+
+- Emberkai Light and Light Contrast give Rust lifetimes, type parameters,
+  disabled and generated code, and OSGi manifest headers their own colors. They
+  were all the same green as macros, so `cfg`-disabled code looked like a macro.
+- Both light themes use the palette for labels, the Plugins page, empty editor
+  hints, toggles, bookmark mnemonics, and learning tooltips instead of
+  IntelliJ Light's black, white, and gray.
+- Secondary text is readable outside panels too: status bar, breadcrumbs, menu
+  shortcuts, popup footers, parameter info, and tooltips (4.5:1 or better).
+- Line numbers are brighter in the dark themes and darker in Light, and stay
+  easier to read on diff backgrounds. Folded code and inlay hints reach 4.5:1 on
+  their chips.
+- Brackets, commas, and other punctuation in Contrast and Light Contrast stand
+  out more. They were dimmer than comments.
+- The identifier under the caret has a soft fill in the dark schemes, tinted rose
+  for writes, like Emberkai Light. It was outlined with a bright box.
+- Bookmarks follow the accent, and links in feature tips are brighter.
+- Theme validation checks all of the above, and that Light keeps the dark
+  scheme's color roles.
+
 ## [2.2.0]
 
 - Languages use the same colors for the same roles as Java:
