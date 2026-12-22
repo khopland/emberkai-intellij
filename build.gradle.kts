@@ -132,6 +132,17 @@ tasks.verifyPluginSignature {
     inputArchiveFile = tasks.signPlugin.flatMap { it.signedArchiveFile }
 }
 
+// CI's build job runs this so the Gradle cache it saves on main contains Plugin Verifier. The verify jobs only
+// read that cache, and would otherwise each download the CLI from Maven Central on every run.
+tasks.register("downloadPluginVerifier") {
+    description = "Downloads the Plugin Verifier CLI into the Gradle cache."
+    val verifier: FileCollection = configurations["intellijPluginVerifier"]
+    inputs.files(verifier)
+    doLast {
+        check(!verifier.isEmpty) { "Plugin Verifier did not resolve to any files." }
+    }
+}
+
 tasks.register<Sync>("prepareRelease") {
     group = "distribution"
     description = "Signs the plugin when configured and stages the release ZIP with a SHA-256 checksum."
