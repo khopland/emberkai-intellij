@@ -13,8 +13,8 @@
     "border": "#d3cdcc",
     "transparent": "#ffffff00",
     "text-default": "#29242a",
-    "text-muted": "#706b6e",
-    "text-secondary": "#706b6e",
+    "text-muted": "#656063",
+    "text-secondary": "#656063",
     "text-disabled": "#9a9598",
     "text-over-accent": "#29242a",
     "text-over-accent-inverted": "#fffdfb",
@@ -371,6 +371,9 @@
       "selectionBorderColor": "accent"
     },
     "Table": {
+      "hoverInactiveBackground": "#00000008",
+      "lightSelectionInactiveBackground": "shell",
+      "alternativeRowBackground": "tool-window-bg-alt",
       "background": "tool-window-bg",
       "stripeColor": "tool-window-bg",
       "foreground": "foreground",
@@ -463,7 +466,19 @@
       "disabledIconColor": "text-disabled"
     },
     "TabbedPane.disabledUnderlineColor": "text-disabled",
-    "Label.selectedForeground": "foreground",
+    "Label": {
+      "foreground": "foreground",
+      "selectedForeground": "foreground",
+      "selectedDisabledForeground": "text-disabled"
+    },
+    "SpeedSearch.foreground": "foreground",
+    "Editor.foreground": "text-muted",
+    "SearchField.errorForeground": "#b3004f",
+    "TitlePane.inactiveInfoForeground": "text-disabled",
+    "GutterTooltip.lineSeparatorColor": "border",
+    "Panel.mouseShortcutBackground": "shell",
+    "Tree.textBackground": "tool-window-bg",
+    "StatusBar.Breadcrumbs.floatingBackground": "popup-bg",
     "OptionPane.messageForeground": "foreground",
     "TitledBorder.titleColor": "foreground",
     "SplitPane.highlight": "layer-1-bg",
@@ -656,6 +671,8 @@
     "RunWidget.foreground": "foreground",
     "MainWindow.Tab": {
       "background": "#d9d0ce",
+      "foreground": "#524d50",
+      "selectedForeground": "foreground",
       "selectedInactiveBackground": "tool-window-bg-alt",
       "hoverForeground": "foreground",
       "borderColor": "surface"
@@ -691,19 +708,36 @@
     "Tag.background": "shell",
     "MemoryIndicator.allocatedBackground": "shell",
     "Plugins.Button.installFocusedBackground": "accent-success-bg-secondary",
-    "ToggleButton.onBackground": "accent-success-bg",
+    "Plugins.Button.installBackground": "surface",
+    "Plugins.background": "surface",
+    "Plugins.SectionHeader.foreground": "text-muted",
+    "ToggleButton": {
+      "onBackground": "accent-success-bg",
+      "onForeground": "#fffdfb",
+      "offBackground": "layer-1-bg",
+      "offForeground": "text-muted",
+      "buttonColor": "control-border-raised"
+    },
     "Bookmark": {
       "iconBackground": "accent",
       "Mnemonic": {
         "iconBackground": "accent-muted",
         "iconBorderColor": "accent",
         "iconForeground": "foreground"
-      }
+      },
+      "MnemonicCurrent.foreground": "text-over-accent",
+      "MnemonicAssigned.foreground": "#fffdfb"
     },
+    "BookmarkMnemonicCurrent.foreground": "foreground",
+    "GotItTooltip.stepForeground": "text-muted",
     "Tooltip.Learning": {
       "spanBackground": "accent-muted",
       "stepNumberForeground": "foreground",
-      "secondaryActionForeground": "foreground"
+      "secondaryActionForeground": "foreground",
+      "codeForeground": "foreground",
+      "codeBorderColor": "#29242a80",
+      "linkUnderlineDefaultColor": "#29242a80",
+      "linkUnderlineHoveredColor": "foreground"
     },
     "Plugins.Button.installFillForeground": "#fffdfb",
     "RunWidget.runningIconColor": "#fffdfb"

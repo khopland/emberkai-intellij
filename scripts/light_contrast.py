@@ -2,7 +2,7 @@
 
 Every text color below its target is darkened along its own hue (HLS lightness only) until it
 reaches the target against both the editor and caret-row backgrounds: 4.6:1 for code, 5.4:1 for
-bright ANSI colors, and 5.6:1 for comments, line numbers, and semantic highlighting stops.
+bright ANSI colors, and 5.6:1 for comments, punctuation, line numbers, and semantic highlighting stops.
 Backgrounds, effects drawn in other colors, and invisible placeholders keep Light's colors.
 Red-green deficiency colors (see colorblind_alternates.py) are darkened with the color they replace.
 
@@ -60,6 +60,8 @@ STRONG_ATTRS = re.compile(r'DEFAULT_(LINE|BLOCK|DOC)_COMMENT|RAINBOW_COLOR\d')
 attrs = text[attrs_start:]
 # ANSI bright colors and gray keep their order against the normal ones once darkened.
 TARGETS = {'CONSOLE_GRAY_OUTPUT': 5.2}
+# Brackets, commas, and other muted text must not end up dimmer than comments.
+MUTED = '706b6e'
 INVISIBLE = {'INVISIBLE_INLAY_BUTTON', 'COMPOSE_INVISIBLE_PORT_BUTTON'}
 def fix_attr(m):
     name, body = m.group(1), m.group(2)
@@ -68,6 +70,7 @@ def fix_attr(m):
     fg = re.search(r'name="FOREGROUND" value="(#?[0-9a-fA-F]{6,8})"', body)
     if not fg: return m.group(0)
     assert 'deuteranopia' not in body, 'darken the deficiency colors of ' + name
+    if fg.group(1).lstrip('#').lower() == MUTED: target = max(target, STRONG)
     old, new = fg.group(1), darken('#' + fg.group(1).lstrip('#'), target)
     body = body.replace('name="FOREGROUND" value="%s"' % old, 'name="FOREGROUND" value="%s"' % new)
     # Underlines drawn in the text color follow it; other effects keep their color.

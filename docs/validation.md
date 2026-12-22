@@ -13,10 +13,15 @@ Contrast text thresholds, and Islands geometry and selected controls. Light
 Contrast must keep each Light syntax style, map each Light syntax color to one
 darker color, and reach 4.5:1 for all editor text. `scripts/light_contrast.py`
 derives both Light Contrast schemes from Emberkai Light.
+In both Contrast schemes, punctuation must not be dimmer than comments. Secondary
+text must also reach 4.5:1 on the status bar, window frame, menus, popups, and
+tooltips. Light must give every key the light version of its dark color role, so
+distinct roles cannot collapse into one color. This also covers the Rust keys.
 Run/stop and plugin install buttons must use the palette's green and red with
 4.5:1 foregrounds, every Islands color ramp must be replaced by the palette,
 secondary text must reach 4.5:1, editor text without its own background must
-reach 3:1, unused and deprecated code must differ from comments, and accents must differ visibly from the error
+reach 3:1, line numbers must reach 3.5:1, folded code and inlay hints must reach
+4.5:1 on their own chips, unused and deprecated code must differ from comments, and accents must differ visibly from the error
 and warning colors. Editor schemes must not contain known colors or plugin keys inherited
 from the themes Emberkai was adapted from. Emberkai's dark schemes extend Darcula
 and its light schemes extend Default, so every key that the base scheme, or a
@@ -123,10 +128,18 @@ and inspect ANSI output in the Run console. The sample requires Java 21+.
   library calls in `Emberkai.kt`.
 - In RustRover, open `emberkai.rs` and check lifetimes, type parameters, macros,
   mutable bindings, the `unsafe` block, and the `cfg`-disabled function. Rust
-  isn't bundled with IntelliJ IDEA, so the headless checks don't cover these keys.
+  isn't bundled with IntelliJ IDEA, so the headless checks only cover their colors in Light.
 - Open `SemanticDemo.java`, enable semantic highlighting in Language Defaults,
   and check that declarations and references share colors. Disable it again to
   check the original parameter/variable colors. Repeat with Contrast, Light, and No Italics.
+
+## Visual check, 22 December 2026
+
+Checked the generated gallery captures of all seven presets in IntelliJ IDEA
+2026.3 on macOS: Java syntax, inlay hints, code vision, line numbers, the Project
+view, and the status bar. The soft fill on the identifier under the caret was
+checked in Emberkai Islands. Not checked live: the diff viewer, the consoles,
+tooltips, bookmarks, the Plugins page, and Rust.
 
 ## Visual check, 12 November 2026
 

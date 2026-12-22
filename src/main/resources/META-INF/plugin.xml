@@ -36,6 +36,27 @@
 
   <change-notes>
   <![CDATA[
+  <p>2.2.1 — Readability fixes in every preset.</p>
+  <ul>
+    <li>Rust lifetimes, type parameters, and disabled code have their own colors again in
+    the light themes. They were all the same green as macros.</li>
+    <li>Status bar, menu, popup, and tooltip text is easier to read, as are line numbers,
+    folded code, and inlay hints.</li>
+    <li>Punctuation in Contrast and Light Contrast is no longer dimmer than comments.</li>
+    <li>The identifier under the caret has a soft fill in the dark themes instead of a
+    bright box.</li>
+    <li>Labels, toggles, bookmarks, and the Plugins page use the palette in the light
+    themes instead of IntelliJ's black, white, and gray.</li>
+  </ul>
+  <p>2.2.0 — Light Contrast theme and red-green colorblind support.</p>
+  <ul>
+    <li>New <b>Emberkai Islands Light Contrast</b> with darker syntax colors and
+    secondary text.</li>
+    <li>Diff, gutter, and file status colors stay apart with the IDE's red-green vision
+    deficiency setting.</li>
+    <li>Kotlin, JavaScript, TypeScript, Python, and YAML use the same colors for the same
+    roles as Java.</li>
+  </ul>
   <p>2.1.0 — New light theme.</p>
   <ul>
     <li>New <b>Emberkai Islands Light</b> with warm paper

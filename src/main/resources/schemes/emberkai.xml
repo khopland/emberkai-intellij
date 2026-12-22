@@ -66,9 +66,9 @@
     <option name="DOC_COMMENT_LINK" value="#5ad4e6" />
     <option name="FILESTATUS_ADDED" value="#7bd88f" deuteranopia="#5ad4e6" protanopia="#5ad4e6" />
     <option name="FILESTATUS_COPIED" value="#7bd88f" deuteranopia="#5ad4e6" protanopia="#5ad4e6" />
-    <option name="FILESTATUS_DELETED" value="#69676c" />
+    <option name="FILESTATUS_DELETED" value="#78767b" />
     <option name="FILESTATUS_HIJACKED" value="#fce566" />
-    <option name="FILESTATUS_IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM" value="#69676c" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM" value="#78767b" />
     <option name="FILESTATUS_IDEA_FILESTATUS_IGNORED" value="#78767b" />
     <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_BOTH_CONFLICTS" value="#fd9353" />
     <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_CONFLICTS" value="#fd9353" />
@@ -80,7 +80,7 @@
     <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="#5ad4e6" deuteranopia="#948ae3" protanopia="#948ae3" />
     <option name="FILESTATUS_NOT_CHANGED_RECURSIVE" value="#5ad4e6" deuteranopia="#948ae3" protanopia="#948ae3" />
     <option name="FILESTATUS_RENAMED" value="#5ad4e6" deuteranopia="#948ae3" protanopia="#948ae3" />
-    <option name="FILESTATUS_SUPPRESSED" value="#69676c" />
+    <option name="FILESTATUS_SUPPRESSED" value="#78767b" />
     <option name="FILESTATUS_SWITCHED" value="#948ae3" />
     <option name="FILESTATUS_UNKNOWN" value="#fd9353" />
     <option name="FILESTATUS_addedOutside" value="#7bd88f" deuteranopia="#5ad4e6" protanopia="#5ad4e6" />
@@ -103,7 +103,7 @@
     <option name="JUPYTER.GUTTER_INPUT_EXECUTION_COUNT" value="#5ad4e6" />
     <option name="JUPYTER.GUTTER_OUTPUT_EXECUTION_COUNT" value="#fd9353" />
     <option name="JUPYTER.PROGRESS_STATUS_RUNNING_COLOR" value="#7bd88f" />
-    <option name="LINE_NUMBERS_COLOR" value="#69676c" />
+    <option name="LINE_NUMBERS_COLOR" value="#78767b" />
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="#bab6c0" />
     <option name="LOOKUP_COLOR" value="#2e2d2f" />
     <option name="METHOD_SEPARATORS_COLOR" value="#525053" />
@@ -165,20 +165,20 @@
     <option name="TEARLINE_COLOR" value="#363537" />
     <option name="TOOLTIP" value="#363537" />
     <option name="Table.hoverBackground" value="#2b2b2b" />
-    <option name="VCS_ANNOTATIONS_COLOR_1" value="#69676c" />
+    <option name="VCS_ANNOTATIONS_COLOR_1" value="#78767b" />
     <option name="VCS_ANNOTATIONS_COLOR_2" value="#525053" />
     <option name="VCS_ANNOTATIONS_COLOR_3" value="#fc618d" />
     <option name="VCS_ANNOTATIONS_COLOR_4" value="#5ad4e6" />
     <option name="VCS_ANNOTATIONS_COLOR_5" value="#fd9353" />
     <option name="VISUAL_INDENT_GUIDE" value="#363537" />
     <option name="WHITESPACES" value="#5f5d63" />
-    <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="#69676c" />
+    <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="#78767b" />
   </colors>
   <attributes>
     <option name="$EXCLUDED_NODE">
       <value>
         <option name="EFFECT_TYPE" value="3" />
-        <option name="EFFECT_COLOR" value="#69676c" />
+        <option name="EFFECT_COLOR" value="#78767b" />
       </value>
     </option>
     <option name="$HAS_READ_ONLY_CHILD">
@@ -320,7 +320,7 @@
     <option name="BEAN.INACTIVE">
       <value>
         <option name="EFFECT_TYPE" value="6" />
-        <option name="EFFECT_COLOR" value="#69676c" />
+        <option name="EFFECT_COLOR" value="#78767b" />
       </value>
     </option>
     <option name="BLINKING_HIGHLIGHTS_ATTRIBUTES">
@@ -1253,7 +1253,7 @@
     </option>
     <option name="FOLDED_TEXT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="#8b888f" />
+        <option name="FOREGROUND" value="#a09da4" />
         <option name="BACKGROUND" value="#363537" />
       </value>
     </option>
@@ -1519,8 +1519,9 @@
     </option>
     <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
       <value>
+        <option name="BACKGROUND" value="#3b3a3d" />
         <option name="ERROR_STRIPE_COLOR" value="#8b888f" />
-        <option name="EFFECT_COLOR" value="#8b888f" />
+        <option name="EFFECT_COLOR" value="#525053" />
       </value>
     </option>
     <option name="IGNORE.BRACKET">
@@ -1575,7 +1576,7 @@
     <option name="INACTIVE_HYPERLINK_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="#78767b" />
-        <option name="EFFECT_COLOR" value="#69676c" />
+        <option name="EFFECT_COLOR" value="#78767b" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
@@ -1664,7 +1665,7 @@
     </option>
     <option name="INLAY_DEFAULT">
       <value>
-        <option name="FOREGROUND" value="#8b888f" />
+        <option name="FOREGROUND" value="#a09da4" />
         <option name="BACKGROUND" value="#363537" />
       </value>
     </option>
@@ -2496,7 +2497,7 @@
     </option>
     <option name="NO_ANALYSIS">
       <value>
-        <option name="ERROR_STRIPE_COLOR" value="#69676c" />
+        <option name="ERROR_STRIPE_COLOR" value="#78767b" />
       </value>
     </option>
     <option name="OC.CLASS_REFERENCE">
@@ -2732,7 +2733,7 @@
     </option>
     <option name="PROPERTIES.INVALID_STRING_ESCAPE">
       <value>
-        <option name="FOREGROUND" value="#fc618d" />
+        <option name="FOREGROUND" value="#fb81a6" />
         <option name="BACKGROUND" value="#492d35" />
         <option name="EFFECT_COLOR" value="#fc618d" />
         <option name="EFFECT_TYPE" value="2" />
@@ -3822,8 +3823,9 @@
     </option>
     <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES">
       <value>
+        <option name="BACKGROUND" value="#492d35" />
         <option name="ERROR_STRIPE_COLOR" value="#8b888f" />
-        <option name="EFFECT_COLOR" value="#8b888f" />
+        <option name="EFFECT_COLOR" value="#525053" />
       </value>
     </option>
     <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
